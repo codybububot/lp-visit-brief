@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+  LP Visit Brief template. Fill the PLACEHOLDER blocks below.
+  House style is in the <style> block — do not change colors/fonts unless asked.
+  For a Chinese brief: translate all visible text; layout and CSS stay the same.
+  CJK fonts are already loaded, so Chinese addresses/text render cleanly.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { size: A4; margin: 13mm 15mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
+    color: #1a1a1a; font-size: 9.4pt; line-height: 1.42; margin: 0;
+  }
+  .title { font-size: 17pt; font-weight: 700; color: #0b3d66; margin: 0 0 3px; }
+  .meta { font-size: 9.4pt; color: #444; margin: 0 0 12px; }
+  .meta strong { color: #0b3d66; }
+  hr { border: none; border-top: 1.5px solid #0b3d66; margin: 11px 0; opacity: .25; }
+  h2 { font-size: 11.4pt; color: #0b3d66; margin: 13px 0 6px; }
+  h3 { font-size: 10.1pt; color: #0b3d66; margin: 12px 0 4px; }
+  h3 .tag { font-weight: 400; color: #6b7a88; font-size: 8.7pt; }
+  table { width: 100%; border-collapse: collapse; margin: 5px 0; }
+  th { background: #0b3d66; color: #fff; text-align: left; font-size: 8.7pt;
+       padding: 6px 9px; font-weight: 600; }
+  td { padding: 5px 9px; border-bottom: 1px solid #e3e8ec; font-size: 8.9pt; vertical-align: top; }
+  tr:nth-child(even) td { background: #f6f8fa; }
+  .cjk { font-family: "Noto Sans CJK SC", sans-serif; }
+  ul { margin: 4px 0 6px; padding-left: 17px; }
+  li { margin: 2px 0; }
+  p { margin: 4px 0; }
+  .links a { color: #0b5fa5; text-decoration: none; }
+  .links li { margin: 2.5px 0; }
+  strong { color: #11314d; }
+</style>
+</head>
+<body>
+
+  <!-- TITLE: e.g. "Shenzhen Visit Brief" / "深圳行程简介" -->
+  <div class="title">[[TITLE]]</div>
+
+  <!-- META: Date + Host. Localize the labels for Chinese. -->
+  <div class="meta"><strong>Date:</strong> [[DATE]] &nbsp;·&nbsp; <strong>Host:</strong> [[HOST]]</div>
+
+  <!-- SCHEDULE: one <tr> per stop. Locations may use class="cjk" for Chinese addresses. -->
+  <table>
+    <tr><th style="width:18%">Time</th><th style="width:40%">Activity</th><th style="width:42%">Location</th></tr>
+    <!-- BEGIN SCHEDULE ROWS -->
+    <tr><td>[[TIME]]</td><td>[[ACTIVITY]]</td><td>[[LOCATION]]</td></tr>
+    <!-- END SCHEDULE ROWS -->
+  </table>
+
+  <hr>
+
+  <!-- "About the day" — localize heading for Chinese -->
+  <h2>About the day</h2>
+
+  <!-- HOST FUND — always include -->
+  <h3>[[FUND NAME]] <span class="tag">— your host</span></h3>
+  <p>[[FUND PROFILE PARAGRAPH]]</p>
+
+  <!-- STOP TEMPLATE — repeat one block per stop.
+       The <span class="tag"> is optional (use for time / "· portfolio" labels). -->
+  <h3>[[STOP NAME]] <span class="tag">— [[STOP TIME OR TAG]]</span></h3>
+  <p>[[STOP INTRO PARAGRAPH]]</p>
+  <ul>
+    <li>[[BULLET]]</li>
+    <li>[[BULLET]]</li>
+    <li>[[BULLET]]</li>
+  </ul>
+
+  <hr>
+
+  <!-- LINKS — one <li> per stop -->
+  <ul class="links">
+    <li><strong>[[STOP NAME]]</strong> — <a href="[[URL]]">[[LABEL]]</a> · <a href="[[URL]]">[[LABEL]]</a></li>
+  </ul>
+
+</body>
+</html>
